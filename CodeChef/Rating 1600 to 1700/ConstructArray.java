@@ -5,8 +5,6 @@ public class ConstructArray {
 
     public static void main (String[] args) throws java.lang.Exception
     {
-        // Check if there are test cases to process
-        if (!sc.hasNextInt()) return;
         int t = sc.nextInt();
         
         while (t-- > 0) {
